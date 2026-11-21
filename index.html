@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Southern Focusnews — ข่าวท่องเที่ยวชุมชน เศรษฐกิจ สังคม และสิ่งแวดล้อมจากทั่วภาคใต้">
+  <meta name="theme-color" content="#073b68">
+  <title>Southern Focusnews | ข่าวภาคใต้</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>สื่อข่าวท้องถิ่น เพื่อคนใต้และทุกคนที่สนใจภาคใต้</span>
+      <time id="today-date"></time>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Southern Focusnews หน้าแรก">
+        <img class="brand-logo" src="assets/southern-focusnews-logo.png" alt="">
+        <span class="brand-name">southern<strong>focusnews</strong><small>โฟกัสข่าวภาคใต้</small></span>
+      </a>
+      <nav class="main-nav" aria-label="หมวดข่าว">
+        <a class="nav-link active" href="#top-stories">ข่าวเด่น</a>
+        <a class="nav-link" href="#local-stories" data-category-link="ท่องเที่ยวชุมชน">ท่องเที่ยวชุมชน</a>
+        <a class="nav-link" href="#local-stories" data-category-link="เศรษฐกิจ">เศรษฐกิจ</a>
+        <a class="nav-link" href="#local-stories" data-category-link="สังคม">สังคม</a>
+        <a class="nav-link" href="#local-stories" data-category-link="สิ่งแวดล้อม">สิ่งแวดล้อม</a>
+      </nav>
+      <a class="header-button" href="#local-stories">อ่านข่าว <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container lead-section" id="top-stories" aria-labelledby="lead-title">
+      <a class="lead-story" href="#local-stories">
+        <img src="assets/southern/southern-landscape.jpg" alt="ภาพทะเลสาบและภูเขาหินปูนทางภาคใต้">
+        <span class="lead-overlay"></span>
+        <span class="lead-content">
+          <span class="lead-kicker"><span></span> SOUTHERN FOCUS · เรื่องเด่น</span>
+          <span class="lead-category">ท่องเที่ยวชุมชน</span>
+          <strong id="lead-title">ออกเดินทางช้า ๆ<br>รู้จักภาคใต้ผ่านวิถีชุมชน</strong>
+          <span class="lead-summary">ทะเล ภูเขา และเรื่องราวของผู้คน — ชวนมองการท่องเที่ยวในมุมที่ลึกกว่าปลายทาง</span>
+          <span class="lead-action">อ่านเรื่องเด่น <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="image-caption">ภาพประกอบ · ภาคใต้</span>
+      </a>
+      <aside class="lead-aside">
+        <div class="aside-heading"><span class="section-kicker">FOCUS STORIES</span><span class="aside-rule"></span></div>
+        <a class="brief-story" href="#local-stories">
+          <img src="assets/southern/southern-port.jpg" alt="ท่าเรือและการขนส่งสินค้าในพื้นที่ภาคใต้">
+          <span><small>เศรษฐกิจ · สงขลา</small><strong>ท่าเรือและการค้าชายแดน กับโอกาสของเศรษฐกิจใต้</strong></span>
+        </a>
+        <a class="brief-story" href="#local-stories">
+          <img src="assets/southern/southern-community.jpg" alt="ชุมชนร่วมพูดคุยในเวทีท้องถิ่น">
+          <span><small>สังคม · ปัตตานี</small><strong>ฟังเสียงชุมชน วางอนาคตท้องถิ่นไปด้วยกัน</strong></span>
+        </a>
+        <a class="brief-story" href="#local-stories">
+          <img src="assets/southern/southern-old-town.jpg" alt="บรรยากาศถนนย่านเมืองเก่าทางใต้">
+          <span><small>ท่องเที่ยวชุมชน · ภูเก็ต</small><strong>เสน่ห์ย่านเก่าและเรื่องเล่าที่ซ่อนอยู่ในเมือง</strong></span>
+        </a>
+      </aside>
+    </section>
+
+    <section class="topic-strip" aria-label="เลือกอ่านตามหมวดข่าว">
+      <div class="container topic-list">
+        <button class="topic-card topic-travel" type="button" data-topic="ท่องเที่ยวชุมชน">
+          <span class="topic-icon" aria-hidden="true">⌁</span><span><strong>ท่องเที่ยวชุมชน</strong><small>รู้จักถิ่นใต้ผ่านผู้คนและวิถีชีวิต</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-economy" type="button" data-topic="เศรษฐกิจ">
+          <span class="topic-icon" aria-hidden="true">↗</span><span><strong>เศรษฐกิจท้องถิ่น</strong><small>เกษตร การค้า และอาชีพชุมชน</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-society" type="button" data-topic="สังคม">
+          <span class="topic-icon" aria-hidden="true">◎</span><span><strong>สังคมและชุมชน</strong><small>เรื่องราวผู้คนและคุณภาพชีวิต</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-environment" type="button" data-topic="สิ่งแวดล้อม">
+          <span class="topic-icon" aria-hidden="true">✳</span><span><strong>สิ่งแวดล้อม</strong><small>ทะเล ป่า และทรัพยากรบ้านเรา</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="container news-section" id="local-stories" aria-labelledby="news-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">LATEST FROM THE SOUTH</p><h2 id="news-title">ข่าวสารภาคใต้ <span>.</span></h2></div>
+        <label class="search-box">
+          <button class="search-toggle" id="search-toggle" type="button" aria-label="เปิดช่องค้นหา" aria-expanded="false">⌕</button>
+          <input id="news-search" type="search" placeholder="ค้นหาข่าวหรือจังหวัด" aria-label="ค้นหาข่าวหรือจังหวัด">
+        </label>
+      </div>
+      <div class="filter-row">
+        <div class="category-filters" role="group" aria-label="กรองข่าวตามหมวดหมู่">
+          <button class="filter-chip active" type="button" data-filter="ทั้งหมด" aria-pressed="true">ทั้งหมด</button>
+          <button class="filter-chip" type="button" data-filter="ท่องเที่ยวชุมชน" aria-pressed="false">ท่องเที่ยวชุมชน</button>
+          <button class="filter-chip" type="button" data-filter="เศรษฐกิจ" aria-pressed="false">เศรษฐกิจ</button>
+          <button class="filter-chip" type="button" data-filter="สังคม" aria-pressed="false">สังคม</button>
+          <button class="filter-chip" type="button" data-filter="สิ่งแวดล้อม" aria-pressed="false">สิ่งแวดล้อม</button>
+          <button class="filter-chip" type="button" data-filter="เกษตร" aria-pressed="false">เกษตร</button>
+        </div>
+        <span class="sample-note">ตัวอย่างเนื้อหาสำหรับต้นแบบเว็บไซต์</span>
+      </div>
+      <div class="news-grid" id="news-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>ไม่พบข่าวที่ตรงกับคำค้น ลองค้นหาคำอื่นหรือเลือกหมวดใหม่</p>
+    </section>
+
+    <section class="community-banner">
+      <div class="container community-inner">
+        <img src="assets/southern/southern-market.jpg" alt="ผู้ซื้อและผู้ขายพบปะกันในตลาดชุมชน">
+        <div><p class="section-kicker">SOUTHERN COMMUNITY</p><h2>ทุกชุมชนมีเรื่องราว<br>ที่ควรค่าแก่การเล่า</h2><p>ติดตามข่าวจากพื้นที่ เสียงของผู้คน และมุมมองที่หลากหลายจากทั่วภาคใต้</p></div>
+        <a href="#local-stories">ค้นพบเรื่องราว <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#" aria-label="Southern Focusnews หน้าแรก">
+        <img class="brand-logo" src="assets/southern-focusnews-logo.png" alt="">
+        <span class="brand-name">southern<strong>focusnews</strong><small>โฟกัสข่าวภาคใต้</small></span>
+      </a>
+      <p>ข่าวท้องถิ่น เรื่องราวชุมชน และสีสันของภาคใต้</p>
+      <a href="#top-stories">กลับขึ้นด้านบน ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Southern Focusnews</span><span>ภาพประกอบเพื่อการนำเสนอ · โปรดตรวจสอบแหล่งข่าวก่อนเผยแพร่</span></div>
+  </footer>
+</body>
+</html>
