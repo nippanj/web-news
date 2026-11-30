@@ -1,0 +1,1362 @@
+<!-- Images are loaded from the WordPress Media Library URLs below. -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap');
+.sf-wp-embed {
+  width: 100vw;
+  max-width: 100vw;
+  color-scheme: light;
+  --navy: #073b68;
+  --navy-deep: #062d50;
+  --blue: #1666a2;
+  --ink: #172b3b;
+  --muted: #718394;
+  --line: #e2eaf0;
+  --paper: #f5f8fa;
+  --gold: #e8c35e;
+  --serif: "Kanit", sans-serif;
+  --sans: "Sarabun", sans-serif;
+}
+
+.sf-wp-embed, .sf-wp-embed * {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; scroll-padding-top: 85px;
+}
+
+.sf-wp-embed {
+  margin: 0;
+  margin-left: calc(50% - 50vw);
+  background: #f7f9fb;
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sf-wp-embed a {
+  color: inherit; text-decoration: none;
+}
+
+.sf-wp-embed button, .sf-wp-embed input {
+  font: inherit;
+}
+
+.sf-wp-embed button {
+  color: inherit;
+}
+
+.sf-wp-embed .container {
+  width: min(1180px, calc(100% - 48px)); margin-inline: auto;
+}
+
+.sf-wp-embed .utility-bar {
+  background: var(--navy-deep); color: #d3e2ef; font-size: 10px;
+}
+
+.sf-wp-embed .utility-inner {
+  min-height: 31px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+
+.sf-wp-embed .utility-inner time {
+  color: #b6cada;
+}
+
+.sf-wp-embed .site-header {
+  position: sticky; z-index: 5; top: 0; border-bottom: 1px solid var(--line); background: rgb(255 255 255 / 96%); backdrop-filter: blur(12px);
+}
+
+.sf-wp-embed .header-inner {
+  min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+
+.sf-wp-embed .brand {
+  display: inline-flex; flex: 0 0 auto; align-items: center; gap: 8px; white-space: nowrap;
+}
+
+.sf-wp-embed .brand-logo {
+  width: 52px; height: 52px; flex: 0 0 auto; object-fit: contain;
+}
+
+.sf-wp-embed .brand-name {
+  display: block; color: var(--navy); font: 700 16px/1.05 var(--serif); letter-spacing: -.3px;
+}
+
+.sf-wp-embed .brand-name strong {
+  color: #1471ae; font-weight: 700;
+}
+
+.sf-wp-embed .brand small {
+  display: block; margin-top: 4px; color: #6f8190; font: 500 9px/1.2 var(--sans); letter-spacing: 0;
+}
+
+.sf-wp-embed .main-nav {
+  display: flex; align-items: center; gap: clamp(13px, 2vw, 26px);
+}
+
+.sf-wp-embed .nav-link {
+  position: relative; padding-block: 27px; color: #627587; font-size: 12px; white-space: nowrap; transition: color .2s ease;
+}
+
+.sf-wp-embed .nav-link:hover, .sf-wp-embed .nav-link.active {
+  color: var(--navy);
+}
+
+.sf-wp-embed .nav-link.active {
+  font-weight: 700;
+}
+
+.sf-wp-embed .nav-link.active::after {
+  position: absolute; right: 0; bottom: 17px; left: 0; height: 2px; background: #1b81bb; content: "";
+}
+
+.sf-wp-embed .header-button {
+  padding: 9px 13px; border: 1px solid #d5e1e9; border-radius: 5px; color: var(--navy); font-size: 10px; font-weight: 600; white-space: nowrap; transition: background .2s ease;
+}
+
+.sf-wp-embed .header-button:hover {
+  background: #f0f7fb;
+}
+
+.sf-wp-embed .header-button span {
+  margin-left: 5px; color: var(--blue);
+}
+
+.sf-wp-embed .lead-section {
+  display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(270px, .75fr); gap: 22px; padding-top: 24px; padding-bottom: 22px;
+}
+
+.sf-wp-embed .lead-story {
+  position: relative; min-height: 390px; display: block; overflow: hidden; border-radius: 7px; background: #163f5d; color: white;
+}
+
+.sf-wp-embed .lead-story > img {
+  width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center 48%; transition: transform .5s ease;
+}
+
+.sf-wp-embed .lead-story:hover > img {
+  transform: scale(1.035);
+}
+
+.sf-wp-embed .lead-overlay {
+  position: absolute; inset: 0; background: linear-gradient(90deg, rgb(5 42 73 / 92%) 0%, rgb(5 42 73 / 74%) 41%, rgb(5 42 73 / 25%) 100%), linear-gradient(0deg, rgb(3 31 53 / 43%), transparent 58%);
+}
+
+.sf-wp-embed .lead-content {
+  position: absolute; top: 50%; left: clamp(20px, 4vw, 43px); width: min(440px, 68%); display: grid; justify-items: start; transform: translateY(-50%);
+}
+
+.sf-wp-embed .lead-kicker {
+  display: flex; align-items: center; gap: 8px; color: #d0e4f0; font-size: 8px; font-weight: 600; letter-spacing: 1.1px;
+}
+
+.sf-wp-embed .lead-kicker > span {
+  width: 18px; height: 2px; background: var(--gold);
+}
+
+.sf-wp-embed .lead-category {
+  margin-top: 19px; padding: 5px 8px; border-radius: 3px; background: var(--gold); color: #253949; font-size: 9px; font-weight: 700;
+}
+
+.sf-wp-embed .lead-content > strong {
+  margin-top: 10px; font: 500 clamp(26px, 3.2vw, 37px)/1.35 var(--serif); letter-spacing: -.4px;
+}
+
+.sf-wp-embed .lead-summary {
+  max-width: 370px; margin-top: 7px; color: #e1e9ef; font-size: 10px; line-height: 1.8;
+}
+
+.sf-wp-embed .lead-action {
+  display: inline-flex; align-items: center; gap: 13px; margin-top: 16px; color: #f3d16f; font-size: 10px; font-weight: 600;
+}
+
+.sf-wp-embed .lead-action span {
+  font-size: 14px;
+}
+
+.sf-wp-embed .image-caption {
+  position: absolute; right: 9px; bottom: 8px; padding: 4px 6px; border-radius: 2px; background: rgb(3 35 59 / 68%); color: #e0e9ef; font-size: 7px;
+}
+
+.sf-wp-embed .lead-aside {
+  display: flex; flex-direction: column; min-width: 0; padding: 1px 0;
+}
+
+.sf-wp-embed .aside-heading {
+  display: flex; align-items: center; gap: 11px; margin: 3px 0 10px;
+}
+
+.sf-wp-embed .section-kicker {
+  color: #55778f; font-size: 8px; font-weight: 700; letter-spacing: 1px;
+}
+
+.sf-wp-embed .aside-rule {
+  height: 1px; flex: 1; background: var(--line);
+}
+
+.sf-wp-embed .brief-story {
+  min-height: 102px; display: grid; grid-template-columns: 102px 1fr; gap: 11px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+
+.sf-wp-embed .brief-story:last-child {
+  border-bottom: 0;
+}
+
+.sf-wp-embed .brief-story img {
+  width: 102px; height: 76px; display: block; border-radius: 4px; object-fit: cover;
+}
+
+.sf-wp-embed .brief-story > span {
+  display: grid; gap: 5px;
+}
+
+.sf-wp-embed .brief-story small {
+  color: #7d8f9c; font-size: 8px;
+}
+
+.sf-wp-embed .brief-story strong {
+  color: #1e3e55; font: 500 13px/1.55 var(--serif); transition: color .2s ease;
+}
+
+.sf-wp-embed .brief-story:hover strong {
+  color: #1475a8;
+}
+
+.sf-wp-embed .topic-strip {
+  border-block: 1px solid #e6edf2; background: #eef4f7;
+}
+
+.sf-wp-embed .topic-list {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding-block: 15px;
+}
+
+.sf-wp-embed .topic-card {
+  min-width: 0; display: grid; grid-template-columns: 36px minmax(0, 1fr) 15px; align-items: center; gap: 9px; padding: 11px 10px; border: 1px solid #e1e9ee; border-radius: 5px; background: white; text-align: left; cursor: pointer; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.sf-wp-embed .topic-card:hover {
+  transform: translateY(-2px); border-color: #bed4e1; box-shadow: 0 4px 12px rgb(22 61 86 / 7%);
+}
+
+.sf-wp-embed .topic-icon {
+  width: 34px; height: 34px; display: grid; place-items: center; border-radius: 5px; background: #e9f2f7; color: #1d6794; font: 600 21px var(--serif);
+}
+
+.sf-wp-embed .topic-economy .topic-icon {
+  background: #f7f1e4; color: #9c742c;
+}
+
+.sf-wp-embed .topic-society .topic-icon {
+  background: #eaf3f1; color: #397c70;
+}
+
+.sf-wp-embed .topic-environment .topic-icon {
+  background: #eef4e8; color: #668648;
+}
+
+.sf-wp-embed .topic-card > span:nth-child(2) {
+  min-width: 0; display: grid; gap: 3px;
+}
+
+.sf-wp-embed .topic-card strong {
+  color: #27455a; font: 500 12px var(--serif);
+}
+
+.sf-wp-embed .topic-card small {
+  overflow: hidden; color: #8796a0; font-size: 8px; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.sf-wp-embed .topic-arrow {
+  color: #8ca0ac; font-size: 12px;
+}
+
+.sf-wp-embed .news-section {
+  padding-top: 34px; padding-bottom: 41px;
+}
+
+.sf-wp-embed .section-heading {
+  display: flex; align-items: end; justify-content: space-between; gap: 16px;
+}
+
+.sf-wp-embed .section-heading h2 {
+  margin: 2px 0 0; color: var(--navy); font: 600 25px/1.35 var(--serif); letter-spacing: -.3px;
+}
+
+.sf-wp-embed .section-heading h2 > span {
+  color: #d7ad45;
+}
+
+.sf-wp-embed .search-box {
+  width: 238px; height: 36px; display: flex; align-items: center; gap: 8px; padding-inline: 9px; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: #82939e;
+}
+
+.sf-wp-embed .search-box .search-toggle {
+  display: none;
+}
+
+.sf-wp-embed .search-box input {
+  width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 9px;
+}
+
+.sf-wp-embed .search-box input::placeholder {
+  color: #9ba8b0;
+}
+
+.sf-wp-embed .search-box:focus-within {
+  border-color: #85b1ca; box-shadow: 0 0 0 3px #eaf4f8;
+}
+
+.sf-wp-embed .filter-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 18px; padding-bottom: 13px; border-bottom: 1px solid var(--line);
+}
+
+.sf-wp-embed .category-filters {
+  display: flex; flex-wrap: wrap; gap: 6px;
+}
+
+.sf-wp-embed .filter-chip {
+  min-height: 29px; padding: 0 11px; border: 1px solid transparent; border-radius: 3px; background: transparent; color: #728392; cursor: pointer; font-size: 9px; transition: background .2s ease, color .2s ease;
+}
+
+.sf-wp-embed .filter-chip:hover {
+  background: #edf3f6; color: var(--navy);
+}
+
+.sf-wp-embed .filter-chip.active {
+  background: var(--navy); color: white;
+}
+
+.sf-wp-embed .sample-note {
+  flex: 0 0 auto; color: #96a2aa; font-size: 8px;
+}
+
+.sf-wp-embed .news-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px 13px; padding-top: 18px;
+}
+
+.sf-wp-embed .news-card {
+  min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 5px; background: #fff; transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.sf-wp-embed .news-card:hover {
+  transform: translateY(-2px); box-shadow: 0 6px 16px rgb(18 55 80 / 9%);
+}
+
+.sf-wp-embed .news-image-wrap {
+  position: relative; height: 145px; display: block; overflow: hidden; background: #eaf0f3;
+}
+
+.sf-wp-embed .news-image {
+  width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .35s ease;
+}
+
+.sf-wp-embed .news-card:hover .news-image {
+  transform: scale(1.04);
+}
+
+.sf-wp-embed .news-category {
+  position: absolute; left: 9px; bottom: 9px; padding: 5px 8px; border-radius: 3px; background: #fff; color: #245c7a; font-size: 8px; font-weight: 600;
+}
+
+.sf-wp-embed .news-image-wrap .image-caption {
+  right: 6px; bottom: 7px;
+}
+
+.sf-wp-embed .news-card-body {
+  padding: 11px 11px 12px;
+}
+
+.sf-wp-embed .news-meta {
+  display: flex; align-items: center; gap: 7px; color: #8999a4; font-size: 7px;
+}
+
+.sf-wp-embed .meta-dot {
+  width: 3px; height: 3px; border-radius: 50%; background: #a7b3bb;
+}
+
+.sf-wp-embed .news-card h3 {
+  margin: 7px 0 5px; color: #203d53; font: 500 14px/1.55 var(--serif);
+}
+
+.sf-wp-embed .news-card h3 a:hover {
+  color: #1475a8;
+}
+
+.sf-wp-embed .news-card-body > p {
+  min-height: 41px; display: -webkit-box; overflow: hidden; margin: 0; color: #7c8e9a; font-size: 8px; line-height: 1.75; -webkit-box-orient: vertical; -webkit-line-clamp: 3;
+}
+
+.sf-wp-embed .read-more {
+  display: inline-flex; align-items: center; gap: 7px; margin-top: 9px; color: #236a92; font-size: 8px; font-weight: 600;
+}
+
+.sf-wp-embed .read-more span {
+  font-size: 12px; transition: transform .2s ease;
+}
+
+.sf-wp-embed .read-more:hover span {
+  transform: translateX(3px);
+}
+
+.sf-wp-embed .empty-state {
+  padding: 35px 10px; color: var(--muted); text-align: center; font-size: 12px;
+}
+
+.sf-wp-embed .news-grid[hidden] {
+  display: none;
+}
+
+.sf-wp-embed .community-banner {
+  padding-block: 22px; background: #edf3f6;
+}
+
+.sf-wp-embed .community-inner {
+  display: grid; grid-template-columns: 190px minmax(0, 1fr) auto; align-items: center; gap: 22px;
+}
+
+.sf-wp-embed .community-inner > img {
+  width: 190px; height: 112px; display: block; border-radius: 5px; object-fit: cover;
+}
+
+.sf-wp-embed .community-inner .section-kicker {
+  margin: 0 0 4px;
+}
+
+.sf-wp-embed .community-inner h2 {
+  margin: 0; color: var(--navy); font: 500 19px/1.4 var(--serif);
+}
+
+.sf-wp-embed .community-inner > div > p:last-child {
+  margin: 4px 0 0; color: #718695; font-size: 9px; line-height: 1.7;
+}
+
+.sf-wp-embed .community-inner > a {
+  padding: 9px 12px; border: 1px solid #cbdce5; border-radius: 4px; color: #1d668d; font-size: 9px; font-weight: 600; white-space: nowrap;
+}
+
+.sf-wp-embed .community-inner > a span {
+  margin-left: 5px;
+}
+
+.sf-wp-embed .site-footer {
+  background: var(--navy-deep); color: #e6eff5;
+}
+
+.sf-wp-embed .footer-main {
+  min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+
+.sf-wp-embed .footer-brand .brand-logo {
+  width: 42px; height: 42px;
+}
+
+.sf-wp-embed .footer-brand .brand-name {
+  color: #fff; font-size: 13px;
+}
+
+.sf-wp-embed .footer-brand .brand-name strong {
+  color: #94c9e6;
+}
+
+.sf-wp-embed .footer-brand small {
+  color: #c5d6e2; font-size: 8px;
+}
+
+.sf-wp-embed .footer-main > p {
+  margin: 0; color: #c3d3de; font-size: 9px;
+}
+
+.sf-wp-embed .footer-main > a:last-child {
+  color: #e5c76d; font-size: 9px;
+}
+
+.sf-wp-embed .footer-bottom {
+  min-height: 31px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid rgb(255 255 255 / 14%); color: #adc1cf; font-size: 8px;
+}
+
+@media (max-width: 1000px) {
+  .sf-wp-embed .header-inner {
+    gap: 14px;
+  }
+
+  .sf-wp-embed .brand-logo {
+    width: 46px; height: 46px;
+  }
+
+  .sf-wp-embed .brand-name {
+    font-size: 14px;
+  }
+
+  .sf-wp-embed .main-nav {
+    gap: 13px;
+  }
+
+  .sf-wp-embed .nav-link {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .lead-section {
+    grid-template-columns: minmax(0, 1.4fr) minmax(250px, .8fr); gap: 17px;
+  }
+
+  .sf-wp-embed .lead-story {
+    min-height: 350px;
+  }
+
+  .sf-wp-embed .brief-story {
+    grid-template-columns: 85px 1fr; gap: 9px;
+  }
+
+  .sf-wp-embed .brief-story img {
+    width: 85px; height: 69px;
+  }
+
+  .sf-wp-embed .brief-story strong {
+    font-size: 12px;
+  }
+
+  .sf-wp-embed .topic-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sf-wp-embed .news-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 700px) {
+  .sf-wp-embed .container {
+    width: min(100% - 32px, 560px);
+  }
+
+  .sf-wp-embed .utility-inner {
+    min-height: 28px; font-size: 8px;
+  }
+
+  .sf-wp-embed .header-inner {
+    min-height: 67px; flex-wrap: wrap; justify-content: space-between; gap: 0; padding-top: 5px;
+  }
+
+  .sf-wp-embed .brand {
+    gap: 6px;
+  }
+
+  .sf-wp-embed .brand-logo {
+    width: 42px; height: 42px;
+  }
+
+  .sf-wp-embed .brand-name {
+    font-size: 13px;
+  }
+
+  .sf-wp-embed .brand small {
+    margin-top: 2px; font-size: 8px;
+  }
+
+  .sf-wp-embed .header-button {
+    padding: 7px 8px; font-size: 8px;
+  }
+
+  .sf-wp-embed .main-nav {
+    order: 3; width: 100%; justify-content: space-between; gap: 15px; overflow-x: auto;
+  }
+
+  .sf-wp-embed .nav-link {
+    padding: 10px 0 12px; font-size: 9px;
+  }
+
+  .sf-wp-embed .nav-link.active::after {
+    bottom: 5px;
+  }
+
+  .sf-wp-embed .lead-section {
+    grid-template-columns: 1fr; gap: 13px; padding-top: 14px; padding-bottom: 16px;
+  }
+
+  .sf-wp-embed .lead-story {
+    min-height: 300px;
+  }
+
+  .sf-wp-embed .lead-content {
+    left: 20px; width: min(370px, 82%);
+  }
+
+  .sf-wp-embed .lead-content > strong {
+    font-size: 29px;
+  }
+
+  .sf-wp-embed .lead-aside {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+  }
+
+  .sf-wp-embed .aside-heading {
+    grid-column: 1 / -1; margin: 3px 0 0;
+  }
+
+  .sf-wp-embed .brief-story {
+    display: block; min-width: 0; padding: 0 0 8px; border: 0;
+  }
+
+  .sf-wp-embed .brief-story img {
+    width: 100%; height: clamp(70px, 20vw, 110px);
+  }
+
+  .sf-wp-embed .brief-story > span {
+    gap: 3px; padding-top: 5px;
+  }
+
+  .sf-wp-embed .brief-story small {
+    font-size: 7px;
+  }
+
+  .sf-wp-embed .brief-story strong {
+    display: -webkit-box; overflow: hidden; font-size: 10px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  }
+
+  .sf-wp-embed .topic-list {
+    gap: 7px; padding-block: 10px;
+  }
+
+  .sf-wp-embed .topic-card {
+    grid-template-columns: 30px minmax(0, 1fr) 11px; gap: 6px; padding: 8px 7px;
+  }
+
+  .sf-wp-embed .topic-icon {
+    width: 29px; height: 29px; font-size: 17px;
+  }
+
+  .sf-wp-embed .topic-card strong {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .topic-card small {
+    font-size: 7px;
+  }
+
+  .sf-wp-embed .topic-arrow {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .news-section {
+    padding-top: 25px; padding-bottom: 29px;
+  }
+
+  .sf-wp-embed .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .sf-wp-embed .search-box {
+    width: 38px; flex: 0 0 38px; justify-content: center; padding: 0; border-color: transparent; background: transparent;
+  }
+
+  .sf-wp-embed .search-box .search-toggle {
+    width: 30px; height: 30px; display: grid; place-items: center; border: 0; background: transparent; color: #607d8e; cursor: pointer; font-size: 18px;
+  }
+
+  .sf-wp-embed .search-box input {
+    display: none;
+  }
+
+  .sf-wp-embed .search-box.is-open {
+    width: min(210px, 54vw); flex-basis: min(210px, 54vw); justify-content: initial; padding: 0 9px; border-color: #85b1ca; background: #fff;
+  }
+
+  .sf-wp-embed .search-box.is-open input {
+    display: block;
+  }
+
+  .sf-wp-embed .filter-row {
+    align-items: flex-start; flex-direction: column; gap: 6px; margin-top: 12px;
+  }
+
+  .sf-wp-embed .category-filters {
+    gap: 4px;
+  }
+
+  .sf-wp-embed .filter-chip {
+    min-height: 26px; padding-inline: 8px; font-size: 8px;
+  }
+
+  .sf-wp-embed .sample-note {
+    font-size: 7px;
+  }
+
+  .sf-wp-embed .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-top: 12px;
+  }
+
+  .sf-wp-embed .news-image-wrap {
+    height: clamp(90px, 29vw, 140px);
+  }
+
+  .sf-wp-embed .news-card-body {
+    padding: 8px;
+  }
+
+  .sf-wp-embed .news-card h3 {
+    font-size: 11px;
+  }
+
+  .sf-wp-embed .news-meta {
+    font-size: 6px;
+  }
+
+  .sf-wp-embed .news-card-body > p {
+    min-height: 38px; font-size: 7px;
+  }
+
+  .sf-wp-embed .read-more {
+    margin-top: 7px; font-size: 7px;
+  }
+
+  .sf-wp-embed .news-category {
+    left: 5px; bottom: 6px; padding: 4px 5px; font-size: 7px;
+  }
+
+  .sf-wp-embed .news-image-wrap .image-caption {
+    right: 4px; bottom: 5px; font-size: 6px;
+  }
+
+  .sf-wp-embed .community-banner {
+    padding-block: 15px;
+  }
+
+  .sf-wp-embed .community-inner {
+    grid-template-columns: 100px minmax(0, 1fr); gap: 11px;
+  }
+
+  .sf-wp-embed .community-inner > img {
+    width: 100px; height: 83px;
+  }
+
+  .sf-wp-embed .community-inner h2 {
+    font-size: 14px;
+  }
+
+  .sf-wp-embed .community-inner > div > p:last-child {
+    font-size: 7px;
+  }
+
+  .sf-wp-embed .community-inner > a {
+    grid-column: 2; justify-self: start; padding: 6px 8px; font-size: 8px;
+  }
+
+  .sf-wp-embed .footer-main {
+    min-height: 68px; flex-wrap: wrap; justify-content: space-between; gap: 5px 10px; padding-block: 10px;
+  }
+
+  .sf-wp-embed .footer-main > p {
+    order: 3; width: 100%;
+  }
+
+  .sf-wp-embed .footer-bottom {
+    min-height: 34px; font-size: 7px;
+  }
+
+}
+
+@media (max-width: 390px) {
+  .sf-wp-embed .container {
+    width: calc(100% - 24px);
+  }
+
+  .sf-wp-embed .lead-story {
+    min-height: 265px;
+  }
+
+  .sf-wp-embed .lead-content > strong {
+    font-size: 25px;
+  }
+
+  .sf-wp-embed .lead-summary {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .brief-story strong {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .topic-card {
+    grid-template-columns: 26px minmax(0, 1fr);
+  }
+
+  .sf-wp-embed .topic-icon {
+    width: 25px; height: 25px; font-size: 15px;
+  }
+
+  .sf-wp-embed .topic-arrow {
+    display: none;
+  }
+
+  .sf-wp-embed .topic-card strong {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .topic-card small {
+    font-size: 6px;
+  }
+
+}
+
+.sf-wp-embed .utility-inner,
+.sf-wp-embed .footer-main > p,
+.sf-wp-embed .footer-main > a:last-child,
+.sf-wp-embed .community-inner > div > p:last-child {
+  font-size: 14px;
+}
+
+.sf-wp-embed .brand-name {
+  font-size: 20px;
+}
+
+.sf-wp-embed .brand small,
+.sf-wp-embed .footer-brand small {
+  font-size: 13px;
+}
+
+.sf-wp-embed .nav-link {
+  font-size: 16px;
+}
+
+.sf-wp-embed .header-button,
+.sf-wp-embed .lead-action,
+.sf-wp-embed .filter-chip,
+.sf-wp-embed .read-more,
+.sf-wp-embed .community-inner > a,
+.sf-wp-embed .footer-bottom {
+  font-size: 14px;
+}
+
+.sf-wp-embed .lead-story {
+  min-height: 460px;
+}
+
+.sf-wp-embed .lead-kicker,
+.sf-wp-embed .section-kicker {
+  font-size: 12px;
+}
+
+.sf-wp-embed .lead-category {
+  padding: 7px 11px;
+  font-size: 13px;
+}
+
+.sf-wp-embed .lead-content > strong {
+  font: 500 clamp(34px, 3.6vw, 46px)/1.35 var(--serif);
+}
+
+.sf-wp-embed .lead-summary {
+  font-size: 15px;
+}
+
+.sf-wp-embed .image-caption {
+  font-size: 11px;
+}
+
+.sf-wp-embed .brief-story {
+  grid-template-columns: 120px 1fr;
+}
+
+.sf-wp-embed .brief-story img {
+  width: 120px;
+  height: 90px;
+}
+
+.sf-wp-embed .brief-story small,
+.sf-wp-embed .topic-card small,
+.sf-wp-embed .sample-note {
+  font-size: 11px;
+}
+
+.sf-wp-embed .brief-story strong {
+  font-size: 17px;
+}
+
+.sf-wp-embed .topic-card strong {
+  font-size: 16px;
+}
+
+.sf-wp-embed .section-heading h2 {
+  font-size: 34px;
+}
+
+.sf-wp-embed .search-box input {
+  font-size: 14px;
+}
+
+.sf-wp-embed .news-image-wrap {
+  height: 190px;
+}
+
+.sf-wp-embed .news-category {
+  font-size: 12px;
+}
+
+.sf-wp-embed .news-meta {
+  font-size: 11px;
+}
+
+.sf-wp-embed .news-card h3 {
+  font-size: 18px;
+}
+
+.sf-wp-embed .news-card-body > p {
+  min-height: 66px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.sf-wp-embed .community-inner > img {
+  width: 225px;
+  height: 140px;
+}
+
+.sf-wp-embed .community-inner h2 {
+  font-size: 26px;
+}
+
+.sf-wp-embed .footer-brand .brand-name {
+  font-size: 17px;
+}
+
+@media (max-width: 1000px) {
+  .sf-wp-embed .nav-link {
+    font-size: 15px;
+  }
+
+  .sf-wp-embed .brief-story {
+    grid-template-columns: 105px 1fr;
+  }
+
+  .sf-wp-embed .brief-story img {
+    width: 105px;
+    height: 80px;
+  }
+
+  .sf-wp-embed .brief-story strong {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sf-wp-embed .utility-inner {
+    font-size: 11px;
+  }
+
+  .sf-wp-embed .brand-name {
+    font-size: 16px;
+  }
+
+  .sf-wp-embed .brand small,
+  .sf-wp-embed .footer-brand small {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .header-button,
+  .sf-wp-embed .nav-link,
+  .sf-wp-embed .community-inner > a {
+    font-size: 11px;
+  }
+
+  .sf-wp-embed .lead-story {
+    min-height: 340px;
+  }
+
+  .sf-wp-embed .lead-kicker,
+  .sf-wp-embed .lead-category {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .lead-content > strong {
+    font-size: 34px;
+  }
+
+  .sf-wp-embed .lead-summary,
+  .sf-wp-embed .lead-action {
+    font-size: 12px;
+  }
+
+  .sf-wp-embed .section-kicker,
+  .sf-wp-embed .brief-story small,
+  .sf-wp-embed .sample-note {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .brief-story img {
+    width: 100%;
+    height: clamp(90px, 26vw, 140px);
+  }
+
+  .sf-wp-embed .brief-story strong {
+    font-size: 12px;
+  }
+
+  .sf-wp-embed .topic-card strong {
+    font-size: 12px;
+  }
+
+  .sf-wp-embed .topic-card small {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .sf-wp-embed .filter-chip {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .news-image-wrap {
+    height: clamp(120px, 36vw, 170px);
+  }
+
+  .sf-wp-embed .news-card h3 {
+    font-size: 14px;
+  }
+
+  .sf-wp-embed .news-meta {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .news-card-body > p {
+    min-height: 52px;
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .read-more,
+  .sf-wp-embed .community-inner > div > p:last-child {
+    font-size: 10px;
+  }
+
+  .sf-wp-embed .news-category {
+    font-size: 9px;
+  }
+
+  .sf-wp-embed .image-caption {
+    font-size: 8px;
+  }
+
+  .sf-wp-embed .community-inner > img {
+    width: 115px;
+    height: 95px;
+  }
+
+  .sf-wp-embed .community-inner h2 {
+    font-size: 18px;
+  }
+
+  .sf-wp-embed .footer-main > p,
+  .sf-wp-embed .footer-main > a:last-child,
+  .sf-wp-embed .footer-bottom {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .sf-wp-embed .lead-content > strong {
+    font-size: 30px;
+  }
+
+  .sf-wp-embed .brief-story strong {
+    font-size: 11px;
+  }
+
+  .sf-wp-embed .topic-card strong {
+    font-size: 11px;
+  }
+
+  .sf-wp-embed .topic-card small {
+    font-size: 8px;
+  }
+}
+
+</style>
+<div class="sf-wp-embed">
+<div class="utility-bar">
+    <div class="container utility-inner">
+      <span>สื่อข่าวท้องถิ่น เพื่อคนใต้และทุกคนที่สนใจภาคใต้</span>
+      <time id="today-date"></time>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Southern Focusnews หน้าแรก">
+        <img class="brand-logo" src="https://southernfocusnews.com/wp-content/uploads/2026/11/cropped-cropped-407428-1-1.png" alt="">
+        <span class="brand-name">southern<strong>focusnews</strong><small>โฟกัสข่าวภาคใต้</small></span>
+      </a>
+      <nav class="main-nav" aria-label="หมวดข่าว">
+        <a class="nav-link active" href="#top-stories">ข่าวเด่น</a>
+        <a class="nav-link" href="#local-stories" data-category-link="ท่องเที่ยวชุมชน">ท่องเที่ยวชุมชน</a>
+        <a class="nav-link" href="#local-stories" data-category-link="เศรษฐกิจ">เศรษฐกิจ</a>
+        <a class="nav-link" href="#local-stories" data-category-link="สังคม">สังคม</a>
+        <a class="nav-link" href="#local-stories" data-category-link="สิ่งแวดล้อม">สิ่งแวดล้อม</a>
+      </nav>
+      <a class="header-button" href="#local-stories">อ่านข่าว <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container lead-section" id="top-stories" aria-labelledby="lead-title">
+      <a class="lead-story" href="#local-stories">
+        <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/408693.jpg" alt="ตลาดสดและย่านการค้าในเมืองภาคใต้ สะท้อนเศรษฐกิจท้องถิ่น">
+        <span class="lead-overlay"></span>
+        <span class="lead-content">
+          <span class="lead-kicker"><span></span> SOUTHERN FOCUS · เรื่องเด่น</span>
+          <span class="lead-category">เศรษฐกิจ</span>
+          <strong id="lead-title">ตลาดท้องถิ่นหนุน<br>เศรษฐกิจภาคใต้</strong>
+          <span class="lead-summary">เจาะบทบาทตลาด การค้า และผู้ประกอบการท้องถิ่น ที่ช่วยสร้างรายได้และหมุนเวียนเศรษฐกิจในชุมชนภาคใต้</span>
+          <span class="lead-action">อ่านประเด็นเศรษฐกิจ <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="image-caption">ภาพประกอบ · ตลาดและเศรษฐกิจท้องถิ่นภาคใต้</span>
+      </a>
+      <aside class="lead-aside">
+        <div class="aside-heading"><span class="section-kicker">FOCUS STORIES</span><span class="aside-rule"></span></div>
+        <a class="brief-story" href="#local-stories">
+          <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/407438_0.jpg" alt="ท่าเรือและการขนส่งสินค้าในพื้นที่ภาคใต้">
+          <span><small>เศรษฐกิจ · สงขลา</small><strong>ท่าเรือและการค้าชายแดน กับโอกาสของเศรษฐกิจใต้</strong></span>
+        </a>
+        <a class="brief-story" href="#local-stories">
+          <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/407450_0.jpg" alt="ชุมชนร่วมพูดคุยในเวทีท้องถิ่น">
+          <span><small>สังคม · ปัตตานี</small><strong>ฟังเสียงชุมชน วางอนาคตท้องถิ่นไปด้วยกัน</strong></span>
+        </a>
+        <a class="brief-story" href="#local-stories">
+          <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/407480_0.jpg" alt="บรรยากาศถนนย่านเมืองเก่าทางใต้">
+          <span><small>ท่องเที่ยวชุมชน · ภูเก็ต</small><strong>เสน่ห์ย่านเก่าและเรื่องเล่าที่ซ่อนอยู่ในเมือง</strong></span>
+        </a>
+      </aside>
+    </section>
+
+    <section class="topic-strip" aria-label="เลือกอ่านตามหมวดข่าว">
+      <div class="container topic-list">
+        <button class="topic-card topic-travel" type="button" data-topic="ท่องเที่ยวชุมชน">
+          <span class="topic-icon" aria-hidden="true">⌁</span><span><strong>ท่องเที่ยวชุมชน</strong><small>รู้จักถิ่นใต้ผ่านผู้คนและวิถีชีวิต</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-economy" type="button" data-topic="เศรษฐกิจ">
+          <span class="topic-icon" aria-hidden="true">↗</span><span><strong>เศรษฐกิจท้องถิ่น</strong><small>เกษตร การค้า และอาชีพชุมชน</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-society" type="button" data-topic="สังคม">
+          <span class="topic-icon" aria-hidden="true">◎</span><span><strong>สังคมและชุมชน</strong><small>เรื่องราวผู้คนและคุณภาพชีวิต</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="topic-card topic-environment" type="button" data-topic="สิ่งแวดล้อม">
+          <span class="topic-icon" aria-hidden="true">✳</span><span><strong>สิ่งแวดล้อม</strong><small>ทะเล ป่า และทรัพยากรบ้านเรา</small></span><span class="topic-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="container news-section" id="local-stories" aria-labelledby="news-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">LATEST FROM THE SOUTH</p><h2 id="news-title">ข่าวสารภาคใต้ <span>.</span></h2></div>
+        <label class="search-box">
+          <button class="search-toggle" id="search-toggle" type="button" aria-label="เปิดช่องค้นหา" aria-expanded="false">⌕</button>
+          <input id="news-search" type="search" placeholder="ค้นหาข่าวหรือจังหวัด" aria-label="ค้นหาข่าวหรือจังหวัด">
+        </label>
+      </div>
+      <div class="filter-row">
+        <div class="category-filters" role="group" aria-label="กรองข่าวตามหมวดหมู่">
+          <button class="filter-chip active" type="button" data-filter="ทั้งหมด" aria-pressed="true">ทั้งหมด</button>
+          <button class="filter-chip" type="button" data-filter="ท่องเที่ยวชุมชน" aria-pressed="false">ท่องเที่ยวชุมชน</button>
+          <button class="filter-chip" type="button" data-filter="เศรษฐกิจ" aria-pressed="false">เศรษฐกิจ</button>
+          <button class="filter-chip" type="button" data-filter="สังคม" aria-pressed="false">สังคม</button>
+          <button class="filter-chip" type="button" data-filter="สิ่งแวดล้อม" aria-pressed="false">สิ่งแวดล้อม</button>
+          <button class="filter-chip" type="button" data-filter="เกษตร" aria-pressed="false">เกษตร</button>
+        </div>
+        <span class="sample-note">ตัวอย่างเนื้อหาสำหรับต้นแบบเว็บไซต์</span>
+      </div>
+      <div class="news-grid" id="news-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>ไม่พบข่าวที่ตรงกับคำค้น ลองค้นหาคำอื่นหรือเลือกหมวดใหม่</p>
+    </section>
+
+    <section class="community-banner">
+      <div class="container community-inner">
+        <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/407440_0.jpg" alt="ผู้ซื้อและผู้ขายพบปะกันในตลาดชุมชน">
+        <div><p class="section-kicker">SOUTHERN COMMUNITY</p><h2>ทุกชุมชนมีเรื่องราว<br>ที่ควรค่าแก่การเล่า</h2><p>ติดตามข่าวจากพื้นที่ เสียงของผู้คน และมุมมองที่หลากหลายจากทั่วภาคใต้</p></div>
+        <a href="#local-stories">ค้นพบเรื่องราว <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#" aria-label="Southern Focusnews หน้าแรก">
+        <img class="brand-logo" src="https://southernfocusnews.com/wp-content/uploads/2026/11/cropped-cropped-407428-1-1.png" alt="">
+        <span class="brand-name">southern<strong>focusnews</strong><small>โฟกัสข่าวภาคใต้</small></span>
+      </a>
+      <p>ข่าวท้องถิ่น เรื่องราวชุมชน และสีสันของภาคใต้</p>
+      <a href="#top-stories">กลับขึ้นด้านบน ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Southern Focusnews</span><span>ภาพประกอบเพื่อการนำเสนอ · โปรดตรวจสอบแหล่งข่าวก่อนเผยแพร่</span></div>
+  </footer>
+</div>
+<script>
+(() => {
+  const root = document.querySelector('.sf-wp-embed');
+  if (!root) return;
+  const stories = [
+    {
+      category: "ท่องเที่ยวชุมชน",
+      province: "พัทลุง",
+      title: "เที่ยวชุมชน เรียนรู้วิถีคนใต้ริมทะเลสาบ",
+      summary: "ชวนรู้จักเสน่ห์ของท้องถิ่นผ่านอาหาร งานฝีมือ และเรื่องเล่าจากคนในชุมชน",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407473_0.jpg",
+      alt: "ทะเลสาบและภูเขาหินปูนทางภาคใต้"
+    },
+    {
+      category: "เศรษฐกิจ",
+      province: "สงขลา",
+      title: "ท่าเรือและการค้าชายแดน กับโอกาสของเศรษฐกิจใต้",
+      summary: "ชวนทำความเข้าใจบทบาทการขนส่ง การค้า และผู้ประกอบการในเมืองท่าภาคใต้",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407438_0.jpg",
+      alt: "ท่าเรือและการขนส่งสินค้าในพื้นที่ภาคใต้"
+    },
+    {
+      category: "เศรษฐกิจ",
+      province: "สุราษฎร์ธานี",
+      title: "ปาล์มน้ำมันกับวิถีเกษตรกรและเศรษฐกิจท้องถิ่น",
+      summary: "เรื่องราวของผลผลิต อาชีพ และการสร้างมูลค่าเพิ่มที่เริ่มต้นจากชุมชน",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407443_0.jpg",
+      alt: "เกษตรกรทำงานในสวนปาล์มน้ำมัน"
+    },
+    {
+      category: "เกษตร",
+      province: "ตรัง",
+      title: "สวนยางพารา อาชีพที่ผูกพันกับชีวิตคนใต้",
+      summary: "สำรวจภูมิปัญญาและวิถีการทำสวนยางที่ส่งต่อจากรุ่นสู่รุ่น",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407444_0.jpg",
+      alt: "เกษตรกรทำงานในสวนยางพารา"
+    },
+    {
+      category: "สังคม",
+      province: "ปัตตานี",
+      title: "ฟังเสียงชุมชน วางอนาคตท้องถิ่นไปด้วยกัน",
+      summary: "พื้นที่พูดคุยแลกเปลี่ยนมุมมอง เพื่อให้เรื่องของชุมชนได้รับการรับฟัง",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407450_0.jpg",
+      alt: "สมาชิกชุมชนร่วมพูดคุยในเวทีท้องถิ่น"
+    },
+    {
+      category: "สิ่งแวดล้อม",
+      province: "สงขลา",
+      title: "ชวนดูแลชายฝั่ง เริ่มต้นจากความร่วมมือของทุกคน",
+      summary: "รู้จักกิจกรรมอาสาและวิธีที่ชุมชนช่วยกันดูแลทรัพยากรชายฝั่ง",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407451_0.jpg",
+      alt: "อาสาสมัครร่วมกันทำความสะอาดชายหาด"
+    },
+    {
+      category: "ท่องเที่ยวชุมชน",
+      province: "ภูเก็ต",
+      title: "เดินเล่นย่านเมืองเก่า มองภูเก็ตผ่านเรื่องเล่าของผู้คน",
+      summary: "ชวนสัมผัสสถาปัตยกรรม อาหาร และความทรงจำที่ทำให้ย่านเก่ามีชีวิต",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407480_0.jpg",
+      alt: "บรรยากาศถนนย่านเมืองเก่าทางใต้"
+    },
+    {
+      category: "สังคม",
+      province: "พังงา",
+      title: "ตลาดชุมชน พื้นที่พบปะและส่งต่อของดีท้องถิ่น",
+      summary: "จากวัตถุดิบพื้นบ้านถึงสินค้าทำมือ ตลาดสะท้อนความหลากหลายของชุมชน",
+      image: "https://southernfocusnews.com/wp-content/uploads/2026/11/407440_0.jpg",
+      alt: "ผู้ซื้อและผู้ขายพบปะกันในตลาดชุมชน"
+    }
+  ];
+
+  const newsGrid = root.querySelector("#news-grid");
+  const searchInput = root.querySelector("#news-search");
+  const searchToggle = root.querySelector("#search-toggle");
+  const filterButtons = [...root.querySelectorAll(".filter-chip")];
+  const emptyState = root.querySelector("#empty-state");
+  let selectedCategory = "ทั้งหมด";
+  let searchQuery = "";
+  
+  function renderStories() {
+    const filteredStories = stories.filter((story) => {
+      const matchesCategory = selectedCategory === "ทั้งหมด" || story.category === selectedCategory;
+      const searchableText = `${story.title} ${story.summary} ${story.category} ${story.province}`.toLocaleLowerCase("th");
+      return matchesCategory && searchableText.includes(searchQuery.toLocaleLowerCase("th"));
+    });
+  
+    newsGrid.innerHTML = filteredStories.map((story) => `
+      <article class="news-card">
+        <a class="news-image-wrap" href="#local-stories" aria-label="${story.title}">
+          <img class="news-image" src="${story.image}" alt="${story.alt}" loading="lazy">
+          <span class="news-category">${story.category}</span>
+          <span class="image-caption">ภาพประกอบ</span>
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta"><span>${story.province}</span><span class="meta-dot"></span><span>เรื่องเล่าต้นแบบ</span></div>
+          <h3><a href="#local-stories">${story.title}</a></h3>
+          <p>${story.summary}</p>
+          <a class="read-more" href="#local-stories">อ่านต่อ <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    `).join("");
+  
+    emptyState.hidden = filteredStories.length > 0;
+    newsGrid.hidden = filteredStories.length === 0;
+  }
+  
+  function selectCategory(category) {
+    selectedCategory = category;
+    filterButtons.forEach((button) => {
+      const isActive = button.dataset.filter === category;
+      button.classList.toggle("active", isActive);
+      button.setAttribute("aria-pressed", String(isActive));
+    });
+    renderStories();
+  }
+  
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => selectCategory(button.dataset.filter));
+  });
+  
+  root.querySelectorAll("[data-category-link]").forEach((link) => {
+    link.addEventListener("click", () => selectCategory(link.dataset.categoryLink));
+  });
+  
+  root.querySelectorAll("[data-topic]").forEach((button) => {
+    button.addEventListener("click", () => {
+      selectCategory(button.dataset.topic);
+      root.querySelector("#local-stories").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+  
+  searchInput.addEventListener("input", () => {
+    searchQuery = searchInput.value.trim();
+    renderStories();
+  });
+  
+  searchToggle.addEventListener("click", () => {
+    const isExpanded = searchToggle.getAttribute("aria-expanded") !== "true";
+    searchToggle.setAttribute("aria-expanded", String(isExpanded));
+    searchToggle.setAttribute("aria-label", isExpanded ? "ปิดช่องค้นหา" : "เปิดช่องค้นหา");
+    searchToggle.closest(".search-box").classList.toggle("is-open", isExpanded);
+    if (isExpanded) {
+      searchInput.focus();
+    } else {
+      searchInput.value = "";
+      searchQuery = "";
+      renderStories();
+    }
+  });
+  
+  searchInput.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && searchToggle.getAttribute("aria-expanded") === "true") {
+      searchToggle.click();
+      searchToggle.focus();
+    }
+  });
+  
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+      event.preventDefault();
+      searchInput.focus();
+    }
+  });
+  
+  const dateFormatter = new Intl.DateTimeFormat("th-TH", { day: "numeric", month: "long", year: "numeric" });
+  root.querySelector("#today-date").textContent = dateFormatter.format(new Date());
+  renderStories();
+  
+})();
+</script>

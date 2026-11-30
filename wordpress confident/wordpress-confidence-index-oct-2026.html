@@ -1,0 +1,450 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap');
+.sf-confidence-oct-2026, .sf-confidence-oct-2026 * { box-sizing: border-box; }
+
+    .sf-confidence-oct-2026 {
+      color-scheme: light;
+      --ink: #1b3039;
+      --muted: #647780;
+      --line: #e2e9e7;
+      --paper: #f5f7f4;
+      --white: #fff;
+      --navy: #102f3c;
+      --teal: #16776e;
+      --teal-light: #e4f1ed;
+      --gold: #efbd58;
+      --red: #bd5a4b;
+      --green: #187767;
+      --serif: "Kanit", sans-serif;
+      --sans: "Sarabun", sans-serif;
+    }
+
+    .sf-confidence-oct-2026 { scroll-behavior: smooth; scroll-padding-top: 85px; }
+    .sf-confidence-oct-2026 { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    .sf-confidence-oct-2026 a { color: inherit; text-decoration: none; }
+    .sf-confidence-oct-2026 button, .sf-confidence-oct-2026 input { font: inherit; }
+    .sf-confidence-oct-2026 .wrap { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+
+    .sf-confidence-oct-2026 .skip-link { position: absolute; top: -50px; left: 16px; z-index: 20; padding: 10px 14px; border-radius: 6px; background: var(--white); color: var(--navy); }
+    .sf-confidence-oct-2026 .skip-link:focus { top: 12px; }
+    .sf-confidence-oct-2026 .site-header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgb(255 255 255 / 12%); background: rgb(16 47 60 / 97%); color: var(--white); backdrop-filter: blur(12px); }
+    .sf-confidence-oct-2026 .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .sf-confidence-oct-2026 .brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+    .sf-confidence-oct-2026 .brand img { width: 44px; height: 44px; object-fit: contain; }
+    .sf-confidence-oct-2026 .brand-name { color: var(--white); font: 600 16px/1.1 var(--serif); letter-spacing: -.2px; }
+    .sf-confidence-oct-2026 .brand-name strong { color: #a7d8ca; }
+    .sf-confidence-oct-2026 .brand-name small { display: block; margin-top: 4px; color: #bdcecf; font: 400 10px/1.2 var(--sans); letter-spacing: 0; }
+    .sf-confidence-oct-2026 .main-nav { display: flex; align-items: center; gap: 26px; }
+    .sf-confidence-oct-2026 .main-nav a { color: #d3e1df; font-size: 13px; transition: color .2s ease; }
+    .sf-confidence-oct-2026 .main-nav a:hover, .sf-confidence-oct-2026 .main-nav a[aria-current="page"] { color: var(--gold); }
+    .sf-confidence-oct-2026 .header-cta { padding: 9px 14px; border: 1px solid rgb(255 255 255 / 28%); border-radius: 6px; color: #fff; font-size: 12px; }
+
+    .sf-confidence-oct-2026 .hero { border-bottom: 1px solid var(--line); background: #edf2ef; color: var(--ink); }
+    .sf-confidence-oct-2026 .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 28px; padding-block: 40px; }
+    .sf-confidence-oct-2026 .hero-title { width: 100%; text-align: center; }
+    .sf-confidence-oct-2026 .hero-title .eyebrow { justify-content: center; }
+    .sf-confidence-oct-2026 .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--teal); font-size: 11px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; }
+    .sf-confidence-oct-2026 .eyebrow::before { width: 24px; height: 2px; background: var(--gold); content: ""; }
+    .sf-confidence-oct-2026 .hero h1 { max-width: 1160px; margin: 15px auto 12px; color: var(--navy); font: 500 clamp(30px, 3.2vw, 46px)/1.3 var(--serif); letter-spacing: -.5px; }
+    .sf-confidence-oct-2026 .hero-deck { max-width: 620px; margin: 0; color: #52676d; font-size: 16px; line-height: 1.9; }
+    .sf-confidence-oct-2026 .author-card { width: 100%; max-width: 460px; justify-self: center; overflow: hidden; border: 1px solid #dce5e1; border-radius: 9px; background: var(--white); box-shadow: 0 12px 30px rgb(16 47 60 / 10%); }
+    .sf-confidence-oct-2026 .author-card img { width: 100%; aspect-ratio: 4 / 5; display: block; object-fit: cover; object-position: center 24%; }
+    .sf-confidence-oct-2026 .author-copy { display: grid; gap: 5px; padding: 14px; }
+    .sf-confidence-oct-2026 .author-copy span { color: var(--teal); font-size: 11px; font-weight: 700; letter-spacing: .5px; }
+    .sf-confidence-oct-2026 .author-copy strong { color: var(--navy); font: 500 19px/1.35 var(--serif); }
+    .sf-confidence-oct-2026 .author-copy small { color: #687b80; font-size: 11px; line-height: 1.6; }
+    .sf-confidence-oct-2026 .hero-summary { width: 100%; max-width: 860px; }
+    .sf-confidence-oct-2026 .hero-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .sf-confidence-oct-2026 .hero-meta span { padding: 7px 10px; border: 1px solid #d3dfda; border-radius: 4px; color: #52676d; font-size: 11px; }
+    .sf-confidence-oct-2026 .score-panel { width: 100%; display: grid; grid-template-columns: minmax(220px, .55fr) minmax(0, 1fr); align-items: center; padding: 22px 24px; border: 1px solid #c9dfd8; border-radius: 9px; background: #e3f0ec; box-shadow: 0 10px 24px rgb(16 47 60 / 7%); }
+    .sf-confidence-oct-2026 .score-heading { grid-column: 1; grid-row: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px; color: #405b62; font-size: 12px; }
+    .sf-confidence-oct-2026 .score-heading span:last-child { padding: 5px 8px; border-radius: 99px; background: #fff0c8; color: #765915; font-weight: 600; }
+    .sf-confidence-oct-2026 .score-value { grid-column: 1; grid-row: 2; display: flex; align-items: baseline; gap: 10px; margin-top: 8px; }
+    .sf-confidence-oct-2026 .score-value strong { color: var(--navy); font: 600 clamp(54px, 6vw, 76px)/1 var(--serif); letter-spacing: -2px; }
+    .sf-confidence-oct-2026 .score-value span { color: #5c7379; font-size: 12px; }
+    .sf-confidence-oct-2026 .trend-chart { grid-column: 2; grid-row: 1 / 4; width: 100%; max-height: 160px; display: block; margin-top: 0; overflow: visible; }
+    .sf-confidence-oct-2026 .chart-label { fill: #61777c; font: 12px var(--sans); }
+    .sf-confidence-oct-2026 .chart-value { fill: #1b3039; font: 600 13px var(--sans); }
+    .sf-confidence-oct-2026 .chart-grid { stroke: rgb(27 48 57 / 17%); stroke-dasharray: 4 5; }
+    .sf-confidence-oct-2026 .score-foot { grid-column: 1; grid-row: 3; display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; color: #596f75; font-size: 11px; }
+
+    .sf-confidence-oct-2026 .breadcrumb { padding-block: 17px; color: #75868b; font-size: 12px; }
+    .sf-confidence-oct-2026 .breadcrumb span { margin-inline: 8px; color: #a7b3b0; }
+    .sf-confidence-oct-2026 .content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: start; gap: 34px; padding-bottom: 70px; }
+    .sf-confidence-oct-2026 .article { min-width: 0; }
+    .sf-confidence-oct-2026 .article-intro { padding: 4px 0 26px; border-bottom: 1px solid var(--line); }
+    .sf-confidence-oct-2026 .article-intro p { margin: 0; color: #405760; font-size: 16px; line-height: 1.95; }
+    .sf-confidence-oct-2026 .article-intro p + p { margin-top: 13px; }
+    .sf-confidence-oct-2026 .story-copy { padding: 23px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+    .sf-confidence-oct-2026 .story-copy h3 { margin: 0 0 9px; color: #23434c; font: 500 19px/1.45 var(--serif); }
+    .sf-confidence-oct-2026 .story-copy h3:not(:first-child) { margin-top: 22px; }
+    .sf-confidence-oct-2026 .story-copy p { margin: 0; color: #40585c; font-size: 14px; line-height: 1.95; }
+    .sf-confidence-oct-2026 .story-copy p + p { margin-top: 12px; }
+    .sf-confidence-oct-2026 .section { padding-top: 32px; }
+    .sf-confidence-oct-2026 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+    .sf-confidence-oct-2026 .section-kicker { margin: 0 0 4px; color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; }
+    .sf-confidence-oct-2026 .section-heading h2 { margin: 0; color: var(--navy); font: 500 26px/1.35 var(--serif); }
+    .sf-confidence-oct-2026 .section-heading > p { max-width: 330px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; text-align: right; }
+    .sf-confidence-oct-2026 .insight-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .sf-confidence-oct-2026 .insight-card { min-height: 158px; padding: 19px; border: 1px solid var(--line); border-radius: 9px; background: var(--white); }
+    .sf-confidence-oct-2026 .insight-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; }
+    .sf-confidence-oct-2026 .insight-card-top span:last-child { color: var(--red); font-size: 12px; font-weight: 700; }
+    .sf-confidence-oct-2026 .insight-card.positive .insight-card-top span:last-child { color: var(--green); }
+    .sf-confidence-oct-2026 .insight-card strong { display: block; margin-top: 14px; color: var(--navy); font: 600 31px/1.1 var(--serif); }
+    .sf-confidence-oct-2026 .insight-card p { margin: 7px 0 0; color: #708189; font-size: 12px; line-height: 1.6; }
+
+    .sf-confidence-oct-2026 .table-card { overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--white); }
+    .sf-confidence-oct-2026 .table-scroll { overflow-x: auto; }
+    .sf-confidence-oct-2026 table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .sf-confidence-oct-2026 caption { padding: 15px 17px; color: #4a6068; font-size: 12px; text-align: left; }
+    .sf-confidence-oct-2026 thead { background: #eaf2ef; color: #38525a; }
+    .sf-confidence-oct-2026 th, .sf-confidence-oct-2026 td { padding: 12px 14px; border-bottom: 1px solid #edf1ef; text-align: right; white-space: nowrap; }
+    .sf-confidence-oct-2026 th { font-size: 11px; font-weight: 700; }
+    .sf-confidence-oct-2026 th:first-child, .sf-confidence-oct-2026 td:first-child { width: 52%; text-align: left; white-space: normal; }
+    .sf-confidence-oct-2026 tbody tr:last-child td { border-bottom: 0; }
+    .sf-confidence-oct-2026 tbody tr:hover { background: #f8faf8; }
+    .sf-confidence-oct-2026 tbody tr.overall { background: #f3f8f5; font-weight: 700; }
+    .sf-confidence-oct-2026 .change-down { color: var(--red); font-weight: 700; }
+    .sf-confidence-oct-2026 .change-up { color: var(--green); font-weight: 700; }
+    .sf-confidence-oct-2026 .table-note { margin: 11px 2px 0; color: #74858a; font-size: 11px; line-height: 1.7; }
+
+    .sf-confidence-oct-2026 .analysis-card { padding: 22px; border: 1px solid #dce9e4; border-radius: 10px; background: #edf5f1; }
+    .sf-confidence-oct-2026 .analysis-card h3 { margin: 0 0 11px; color: var(--navy); font: 500 20px/1.4 var(--serif); }
+    .sf-confidence-oct-2026 .analysis-card p { margin: 0; color: #40585c; font-size: 14px; line-height: 1.9; }
+    .sf-confidence-oct-2026 .analysis-points { display: grid; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; }
+    .sf-confidence-oct-2026 .analysis-points li { display: grid; grid-template-columns: 24px 1fr; gap: 9px; color: #40585c; font-size: 13px; line-height: 1.75; }
+    .sf-confidence-oct-2026 .analysis-points li::before { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: #d8eae2; color: var(--teal); content: "✓"; font-size: 11px; font-weight: 700; }
+
+    .sf-confidence-oct-2026 .recommendations { display: grid; gap: 10px; }
+    .sf-confidence-oct-2026 .recommendation { display: grid; grid-template-columns: 38px 1fr; gap: 13px; padding: 15px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+    .sf-confidence-oct-2026 .recommendation-num { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; background: var(--teal-light); color: var(--teal); font: 600 15px var(--serif); }
+    .sf-confidence-oct-2026 .recommendation h3 { margin: 0 0 4px; color: #243f48; font: 500 16px/1.4 var(--serif); }
+    .sf-confidence-oct-2026 .recommendation p { margin: 0; color: #6b7b80; font-size: 12px; line-height: 1.75; }
+    .sf-confidence-oct-2026 .recommendation-details { margin: 8px 0 0; padding-left: 18px; color: #6b7b80; font-size: 12px; line-height: 1.75; }
+    .sf-confidence-oct-2026 .recommendation-details li + li { margin-top: 5px; }
+
+    .sf-confidence-oct-2026 .sidebar { position: sticky; top: 96px; display: grid; gap: 14px; }
+    .sf-confidence-oct-2026 .side-card { padding: 18px; border: 1px solid var(--line); border-radius: 9px; background: var(--white); }
+    .sf-confidence-oct-2026 .side-card h2 { margin: 0 0 12px; color: var(--navy); font: 500 17px/1.4 var(--serif); }
+    .sf-confidence-oct-2026 .side-stat { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-block: 10px; border-top: 1px solid #edf1ef; color: #61747b; font-size: 12px; }
+    .sf-confidence-oct-2026 .side-stat strong { color: #23434c; font-size: 14px; }
+    .sf-confidence-oct-2026 .mini-bars { display: grid; gap: 12px; margin-top: 15px; }
+    .sf-confidence-oct-2026 .mini-bar-row { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; color: #63767c; font-size: 11px; }
+    .sf-confidence-oct-2026 .mini-bar { height: 7px; overflow: hidden; border-radius: 99px; background: #e8efec; }
+    .sf-confidence-oct-2026 .mini-bar i { height: 100%; display: block; border-radius: inherit; background: var(--teal); }
+    .sf-confidence-oct-2026 .mini-bar-row strong { color: #334d55; font-size: 11px; text-align: right; }
+    .sf-confidence-oct-2026 .report-footer { border-top: 1px solid var(--line); background: #eef3f0; }
+    .sf-confidence-oct-2026 .footer-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 15px; color: #6d7f83; font-size: 11px; }
+    .sf-confidence-oct-2026 .footer-inner a { color: var(--teal); font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .sf-confidence-oct-2026 .content-grid { grid-template-columns: minmax(0, 1fr) 260px; gap: 22px; }
+      .sf-confidence-oct-2026 .main-nav { gap: 15px; }
+    }
+
+    @media (max-width: 720px) {
+      .sf-confidence-oct-2026 .wrap { width: min(100% - 32px, 600px); }
+      .sf-confidence-oct-2026 .header-inner { min-height: 68px; flex-wrap: wrap; gap: 8px; padding-block: 9px; }
+      .sf-confidence-oct-2026 .brand img { width: 38px; height: 38px; }
+      .sf-confidence-oct-2026 .brand-name { font-size: 14px; }
+      .sf-confidence-oct-2026 .main-nav { order: 3; width: 100%; justify-content: space-between; gap: 12px; overflow-x: auto; padding: 4px 0 2px; }
+      .sf-confidence-oct-2026 .main-nav a { font-size: 11px; white-space: nowrap; }
+      .sf-confidence-oct-2026 .header-cta { padding: 7px 10px; font-size: 10px; }
+      .sf-confidence-oct-2026 .hero-inner { gap: 22px; padding-block: 34px; }
+      .sf-confidence-oct-2026 .hero h1 { font-size: clamp(32px, 9vw, 44px); }
+      .sf-confidence-oct-2026 .hero-deck { font-size: 14px; }
+      .sf-confidence-oct-2026 .author-card { max-width: 460px; }
+      .sf-confidence-oct-2026 .author-copy { padding: 16px; }
+      .sf-confidence-oct-2026 .author-copy strong { font-size: 18px; }
+      .sf-confidence-oct-2026 .author-copy small { font-size: 11px; }
+      .sf-confidence-oct-2026 .score-panel { grid-column: auto; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .sf-confidence-oct-2026 .trend-chart { grid-column: 1; grid-row: auto; max-height: none; margin-top: 8px; }
+      .sf-confidence-oct-2026 .score-heading, .sf-confidence-oct-2026 .score-value, .sf-confidence-oct-2026 .score-foot { grid-column: 1; grid-row: auto; }
+      .sf-confidence-oct-2026 .hero-meta span { font-size: 10px; }
+      .sf-confidence-oct-2026 .score-panel { max-width: 460px; padding: 18px; }
+      .sf-confidence-oct-2026 .score-value strong { font-size: 58px; }
+      .sf-confidence-oct-2026 .content-grid { grid-template-columns: 1fr; gap: 26px; padding-bottom: 45px; }
+      .sf-confidence-oct-2026 .sidebar { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+      .sf-confidence-oct-2026 .article-intro p { font-size: 14px; }
+      .sf-confidence-oct-2026 .section { padding-top: 26px; }
+      .sf-confidence-oct-2026 .section-heading { align-items: start; flex-direction: column; }
+      .sf-confidence-oct-2026 .section-heading h2 { font-size: 23px; }
+      .sf-confidence-oct-2026 .section-heading > p { text-align: left; }
+      .sf-confidence-oct-2026 .insight-card { min-height: 142px; padding: 14px; }
+      .sf-confidence-oct-2026 .insight-card strong { font-size: 27px; }
+      .sf-confidence-oct-2026 .insight-card-top, .sf-confidence-oct-2026 .insight-card p { font-size: 11px; }
+      .sf-confidence-oct-2026 th, .sf-confidence-oct-2026 td { padding: 10px 11px; }
+      .sf-confidence-oct-2026 th:first-child, .sf-confidence-oct-2026 td:first-child { min-width: 190px; }
+      .sf-confidence-oct-2026 .analysis-card { padding: 17px; }
+      .sf-confidence-oct-2026 .story-copy { padding: 17px; }
+      .sf-confidence-oct-2026 .story-copy h3 { font-size: 17px; }
+      .sf-confidence-oct-2026 .story-copy p { font-size: 13px; }
+      .sf-confidence-oct-2026 .recommendation { grid-template-columns: 32px 1fr; gap: 10px; padding: 12px; }
+      .sf-confidence-oct-2026 .recommendation-num { width: 30px; height: 30px; }
+      .sf-confidence-oct-2026 .recommendation-details { font-size: 11px; }
+      .sf-confidence-oct-2026 .footer-inner { min-height: 68px; flex-wrap: wrap; justify-content: flex-start; padding-block: 13px; font-size: 10px; }
+    }
+
+    @media (max-width: 440px) {
+      .sf-confidence-oct-2026 .wrap { width: calc(100% - 24px); }
+      .sf-confidence-oct-2026 .hero-inner { padding-block: 30px; }
+      .sf-confidence-oct-2026 .hero h1 { font-size: 32px; }
+      .sf-confidence-oct-2026 .author-copy strong { font-size: 16px; }
+      .sf-confidence-oct-2026 .author-copy small { font-size: 10px; }
+      .sf-confidence-oct-2026 .eyebrow { font-size: 9px; }
+      .sf-confidence-oct-2026 .hero-meta { gap: 6px; }
+      .sf-confidence-oct-2026 .hero-meta span { padding: 6px 8px; font-size: 9px; }
+      .sf-confidence-oct-2026 .score-value strong { font-size: 52px; }
+      .sf-confidence-oct-2026 .insight-grid, .sf-confidence-oct-2026 .sidebar { grid-template-columns: 1fr; }
+      .sf-confidence-oct-2026 .section-heading h2 { font-size: 21px; }
+      .sf-confidence-oct-2026 .insight-card { min-height: 126px; }
+      .sf-confidence-oct-2026 .insight-card strong { font-size: 25px; }
+      .sf-confidence-oct-2026 table { font-size: 12px; }
+      .sf-confidence-oct-2026 th:first-child, .sf-confidence-oct-2026 td:first-child { min-width: 175px; }
+      .sf-confidence-oct-2026 .mini-bar-row { grid-template-columns: 54px 1fr 38px; }
+    }
+  
+</style>
+<div class="sf-confidence-oct-2026">
+  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://southernfocusnews.com/" aria-label="Southern Focusnews หน้าแรก">
+        <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/cropped-cropped-407428-1-1.png" alt="">
+        <span class="brand-name">southern<strong>focusnews</strong><small>โฟกัสข่าวภาคใต้</small></span>
+      </a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="https://southernfocusnews.com/">หน้าแรก</a>
+        <a href="#findings">ประเด็นสำคัญ</a>
+        <a href="#indicators" aria-current="page">ข้อมูลดัชนี</a>
+        <a href="#recommendations">ข้อเสนอ</a>
+      </nav>
+      <a class="header-cta" href="#indicators">ดูข้อมูลสำรวจ <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="report-title">
+      <div class="wrap hero-inner">
+        <div class="hero-title">
+          <span class="eyebrow">confidence-index-oct-2026</span>
+          <h1 id="report-title">ดัชนีความเชื่อมั่นของประชาชนในภาคใต้ ด้านเศรษฐกิจ<br>และสังคม เดือนตุลาคม 2569</h1>
+        </div>
+        <aside class="author-card" aria-label="ผู้เขียนรายงาน">
+          <img src="https://southernfocusnews.com/wp-content/uploads/2026/11/รูป-วิวัฒน์-2.jpg" alt="ผศ.ดร.วิวัฒน์ จันทร์กิ่งทอง ที่มหาวิทยาลัยหาดใหญ่" fetchpriority="high">
+          <div class="author-copy">
+            <span>ผู้เขียนและผู้รายงานผลสำรวจ</span>
+            <strong>ผศ.ดร.วิวัฒน์ จันทร์กิ่งทอง</strong>
+            <small>ผู้จัดการศูนย์วิจัยนวัตกรรมทางธุรกิจ<br>มหาวิทยาลัยหาดใหญ่</small>
+          </div>
+        </aside>
+        <div class="hero-summary">
+          <p class="hero-deck">ผลสำรวจความเชื่อมั่นของประชาชนภาคใต้ เดือนตุลาคม 2569 ครอบคลุมภาวะเศรษฐกิจ รายได้ ค่าครองชีพ ความปลอดภัย และคุณภาพชีวิต</p>
+          <div class="hero-meta" aria-label="ข้อมูลการสำรวจ">
+            <span>สำรวจ 14 จังหวัดภาคใต้</span>
+            <span>กลุ่มตัวอย่าง 420 คน</span>
+            <span>ตุลาคม 2569</span>
+          </div>
+        </div>
+        <div class="score-panel">
+          <div class="score-heading"><span>ดัชนีความเชื่อมั่นโดยรวม</span><span>ลดลงเล็กน้อย</span></div>
+          <div class="score-value"><strong>40.20</strong><span>คะแนนดัชนี</span></div>
+          <svg class="trend-chart" viewBox="0 0 360 145" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">แนวโน้มดัชนีความเชื่อมั่นโดยรวม</title>
+            <desc id="chart-desc">สิงหาคม 40.70 กันยายน 40.30 และตุลาคม 40.20 คะแนน</desc>
+            <line class="chart-grid" x1="30" y1="30" x2="340" y2="30"></line>
+            <line class="chart-grid" x1="30" y1="75" x2="340" y2="75"></line>
+            <line class="chart-grid" x1="30" y1="120" x2="340" y2="120"></line>
+            <path d="M55 42 L185 77 L315 88 L315 120 L55 120 Z" fill="rgb(22 119 110 / 12%)"></path>
+            <path d="M55 42 L185 77 L315 88" fill="none" stroke="#9a751e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="55" cy="42" r="5" fill="#16776e"></circle>
+            <circle cx="185" cy="77" r="5" fill="#16776e"></circle>
+            <circle cx="315" cy="88" r="5" fill="#f2c96f"></circle>
+            <text class="chart-value" x="55" y="27" text-anchor="middle">40.70</text>
+            <text class="chart-value" x="185" y="62" text-anchor="middle">40.30</text>
+            <text class="chart-value" x="315" y="73" text-anchor="middle">40.20</text>
+            <text class="chart-label" x="55" y="141" text-anchor="middle">ส.ค.</text>
+            <text class="chart-label" x="185" y="141" text-anchor="middle">ก.ย.</text>
+            <text class="chart-label" x="315" y="141" text-anchor="middle">ต.ค.</text>
+          </svg>
+          <div class="score-foot"><span>เทียบกับกันยายน</span><strong>−0.10 คะแนน</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="เส้นทางนำทาง">
+        <a href="https://southernfocusnews.com/">หน้าแรก</a><span>/</span><a href="#main-content">รายงาน</a><span>/</span><strong>ดัชนีความเชื่อมั่น ตุลาคม 2569</strong>
+      </nav>
+
+      <div class="content-grid">
+        <article class="article">
+          <div class="article-intro">
+            <p>ศูนย์วิจัยนวัตกรรมทางธุรกิจ คณะบริหารธุรกิจ มหาวิทยาลัยหาดใหญ่ จัดทำดัชนีความเชื่อมั่นด้านเศรษฐกิจและสังคม โดยสำรวจประชาชนกลุ่มตัวอย่าง 420 คนใน 14 จังหวัดภาคใต้ เพื่อติดตามการเปลี่ยนแปลงของสภาพเศรษฐกิจและสังคมในพื้นที่</p>
+            <p>ผลสำรวจเดือนตุลาคม 2569 ระบุว่าดัชนีความเชื่อมั่นโดยรวมอยู่ที่ 40.20 ลดลงจาก 40.30 ในเดือนกันยายน และ 40.70 ในเดือนสิงหาคม ดัชนีหลายด้านปรับลดลง โดยเฉพาะภาวะเศรษฐกิจ รายได้จากการทำงาน และรายจ่ายด้านการท่องเที่ยว ขณะที่รายจ่ายจำเป็นในครอบครัวและบางด้านของสังคมปรับเพิ่มขึ้น</p>
+            <p>คะแนนดัชนีเป็นค่าติดตามแนวโน้ม ไม่ใช่ร้อยละของผู้ตอบแบบสอบถาม จึงควรพิจารณาคะแนนย้อนหลังและบริบทของแต่ละตัวชี้วัดประกอบกัน</p>
+          </div>
+
+          <section class="section" id="findings" aria-labelledby="findings-title">
+            <div class="section-heading">
+              <div><p class="section-kicker">At a glance</p><h2 id="findings-title">4 สัญญาณสำคัญจากผลสำรวจ</h2></div>
+              <p>เปรียบเทียบคะแนนเดือนตุลาคมกับเดือนกันยายน 2569</p>
+            </div>
+            <div class="insight-grid">
+              <article class="insight-card">
+                <div class="insight-card-top"><span>ความเชื่อมั่นโดยรวม</span><span>−0.10</span></div>
+                <strong>40.20</strong>
+                <p>ภาพรวมยังลดลงต่อเนื่องจากเดือนก่อน</p>
+              </article>
+              <article class="insight-card positive">
+                <div class="insight-card-top"><span>รายจ่ายจำเป็นในครอบครัว</span><span>+0.40</span></div>
+                <strong>52.90</strong>
+                <p>เป็นตัวชี้วัดที่เพิ่มขึ้นจากเดือนกันยายน</p>
+              </article>
+              <article class="insight-card">
+                <div class="insight-card-top"><span>รายจ่ายด้านการท่องเที่ยว</span><span>−0.40</span></div>
+                <strong>43.00</strong>
+                <p>ลดลงจากคะแนน 43.40 ในเดือนกันยายน</p>
+              </article>
+              <article class="insight-card">
+                <div class="insight-card-top"><span>รายได้จากการทำงาน</span><span>−0.30</span></div>
+                <strong>39.50</strong>
+                <p>ลดลงต่อเนื่องจาก 39.80 ในเดือนกันยายน</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section" id="indicators" aria-labelledby="indicators-title">
+            <div class="section-heading">
+              <div><p class="section-kicker">The numbers</p><h2 id="indicators-title">คะแนนดัชนีรายด้าน</h2></div>
+              <p>ดูคะแนนย้อนหลัง 3 เดือนและการเปลี่ยนแปลงจากเดือนกันยายน</p>
+            </div>
+            <div class="table-card">
+              <div class="table-scroll">
+                <table>
+                  <caption>ดัชนีความเชื่อมั่นด้านเศรษฐกิจและสังคมของประชาชนภาคใต้</caption>
+                  <thead>
+                    <tr><th scope="col">รายการ</th><th scope="col">ส.ค. 2569</th><th scope="col">ก.ย. 2569</th><th scope="col">ต.ค. 2569</th><th scope="col">เปลี่ยนแปลง</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>ภาวะเศรษฐกิจโดยรวม</td><td>45.30</td><td>43.70</td><td>43.40</td><td class="change-down">−0.30</td></tr>
+                    <tr><td>รายได้จากการทำงาน</td><td>40.10</td><td>39.80</td><td>39.50</td><td class="change-down">−0.30</td></tr>
+                    <tr><td>รายจ่ายซื้อสินค้าอุปโภคบริโภคที่จำเป็นในครอบครัว</td><td>52.20</td><td>52.50</td><td>52.90</td><td class="change-up">+0.40</td></tr>
+                    <tr><td>รายจ่ายด้านการท่องเที่ยว</td><td>44.60</td><td>43.40</td><td>43.00</td><td class="change-down">−0.40</td></tr>
+                    <tr><td>ความสุขในการดำเนินชีวิต</td><td>44.90</td><td>44.30</td><td>44.10</td><td class="change-down">−0.20</td></tr>
+                    <tr><td>ฐานะการเงิน (รายได้หักรายจ่าย)</td><td>39.80</td><td>39.60</td><td>39.30</td><td class="change-down">−0.30</td></tr>
+                    <tr><td>การออมเงิน</td><td>38.30</td><td>38.10</td><td>38.00</td><td class="change-down">−0.10</td></tr>
+                    <tr><td>การรักษามาตรฐานค่าครองชีพ</td><td>33.90</td><td>33.20</td><td>33.10</td><td class="change-down">−0.10</td></tr>
+                    <tr><td>การลดลงของหนี้สิน</td><td>40.50</td><td>39.90</td><td>39.70</td><td class="change-down">−0.20</td></tr>
+                    <tr><td>ความปลอดภัยในชีวิตและทรัพย์สิน</td><td>40.40</td><td>40.00</td><td>39.80</td><td class="change-down">−0.20</td></tr>
+                    <tr><td>การแก้ปัญหายาเสพติด</td><td>36.30</td><td>36.40</td><td>36.60</td><td class="change-up">+0.20</td></tr>
+                    <tr><td>การแก้ปัญหาความไม่สงบในพื้นที่จังหวัดชายแดนภาคใต้</td><td>33.40</td><td>33.40</td><td>33.50</td><td class="change-up">+0.10</td></tr>
+                    <tr><td>การแก้ปัญหาเศรษฐกิจ</td><td>39.80</td><td>39.80</td><td>39.90</td><td class="change-up">+0.10</td></tr>
+                    <tr class="overall"><td>ความเชื่อมั่นของประชาชนโดยรวม</td><td>40.70</td><td>40.30</td><td>40.20</td><td class="change-down">−0.10</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <p class="table-note">หมายเหตุ: การเปลี่ยนแปลงคำนวณจากคะแนนเดือนตุลาคมลบคะแนนเดือนกันยายน เครื่องหมายบวกหมายถึงคะแนนเพิ่มขึ้น และเครื่องหมายลบหมายถึงคะแนนลดลง ดอกจันในรายงานต้นฉบับระบุว่าดัชนีลดลง</p>
+          </section>
+
+          <section class="section" id="economic-pressure" aria-labelledby="pressure-title">
+            <div class="section-heading">
+              <div><p class="section-kicker">The context</p><h2 id="pressure-title">ค่าครองชีพ รายได้ และความเปราะบางของครัวเรือน</h2></div>
+            </div>
+            <div class="story-copy">
+              <h3>ต้นทุนสูงกดดันธุรกิจและรายได้จากการทำงาน</h3>
+              <p>รายงานระบุว่าต้นทุนพลังงานและค่าขนส่งที่สูงขึ้นเพิ่มภาระให้ผู้ประกอบการรายย่อยและ SMEs ขณะที่กำลังซื้อของประชาชนมีจำกัด ธุรกิจบางส่วนจึงลดกำลังผลิต ลดโอที หรือเลิกจ้าง ส่งผลต่อรายได้และการจ้างงาน นอกจากนี้ ประชาชนยังเผชิญรายได้ไม่แน่นอน ต้นทุนประกอบอาชีพที่สูงขึ้น และความเสี่ยงจากสภาพอากาศที่กระทบงานของลูกจ้างและเกษตรกร</p>
+              <h3>ค่าใช้จ่าย หนี้ และความมั่นคงในชีวิต</h3>
+              <p>เมื่อรายจ่ายประจำ เช่น ค่าอาหาร ค่าไฟ ค่าเช่าบ้าน และค่าผ่อนรถ สูงกว่าความสามารถในการหารายได้ เงินออมและสภาพคล่องของครัวเรือนลดลง บางครอบครัวต้องกู้ยืมหรือลดการบริโภค ซึ่งทำให้การรักษามาตรฐานการครองชีพยากขึ้น รายงานยังเชื่อมโยงความกังวลทางการเงินกับความเครียด เวลาพักผ่อนและเวลาดูแลครอบครัวที่ลดลง ตลอดจนความกังวลต่อความปลอดภัยในชีวิตและทรัพย์สิน</p>
+              <p>ประเด็นเหล่านี้เป็นบริบทประกอบการอ่านผลสำรวจ ไม่ได้ยืนยันเหตุและผลของคะแนนเพียงตัวเดียว ควรติดตามควบคู่กับรายได้ ค่าครองชีพ หนี้สิน และสถานการณ์การจ้างงานในพื้นที่</p>
+            </div>
+          </section>
+
+          <section class="section" id="tourism-impact" aria-labelledby="tourism-title">
+            <div class="section-heading">
+              <div><p class="section-kicker">Local economy</p><h2 id="tourism-title">ท่องเที่ยวชุมชนและสัญญาณที่ต้องติดตาม</h2></div>
+            </div>
+            <div class="story-copy">
+              <h3>รายจ่ายท่องเที่ยวลดลง ขณะที่ตัวชี้วัดบางด้านเพิ่มขึ้น</h3>
+              <p>ดัชนีรายจ่ายด้านการท่องเที่ยวลดจาก 43.40 ในเดือนกันยายนเป็น 43.00 ในเดือนตุลาคม รายงานอธิบายว่าภาระค่าครองชีพและค่าเดินทางอาจทำให้ครอบครัวเลื่อนการเดินทางหรือเลือกเที่ยวใกล้บ้าน ซึ่งส่งผลต่อรายได้ของที่พัก ร้านอาหาร รถรับจ้าง และร้านของฝาก จึงมีข้อเสนอให้ส่งเสริมเส้นทางท่องเที่ยวชุมชนที่มีค่าใช้จ่ายเหมาะสมและเชื่อมโยงสินค้ากับบริการในพื้นที่</p>
+              <p>ในเดือนเดียวกัน คะแนนการแก้ปัญหายาเสพติดเพิ่มเป็น 36.60 การแก้ปัญหาความไม่สงบในพื้นที่จังหวัดชายแดนภาคใต้เพิ่มเป็น 33.50 และการแก้ปัญหาเศรษฐกิจเพิ่มเป็น 39.90 อย่างไรก็ตาม ดัชนีความปลอดภัยในชีวิตและทรัพย์สินอยู่ที่ 39.80 ลดจากเดือนก่อน จึงยังมีข้อเสนอให้แก้จุดเสี่ยง เพิ่มแสงสว่าง และเฝ้าระวังความปลอดภัยควบคู่กับการป้องกันการหลอกลวง</p>
+            </div>
+          </section>
+
+          <section class="section" id="recommendations" aria-labelledby="recommendations-title">
+            <div class="section-heading">
+              <div><p class="section-kicker">Ideas from respondents</p><h2 id="recommendations-title">ข้อเสนอที่ประชาชนอยากเห็น</h2></div>
+            </div>
+            <div class="recommendations">
+              <article class="recommendation">
+                <span class="recommendation-num">01</span>
+                <div><h3>ลดภาระค่าครองชีพและต้นทุนประกอบอาชีพ</h3><p>กำหนดมาตรการช่วยเหลือให้ตรงกับค่าใช้จ่ายจำเป็นและต้นทุนที่ประชาชนต้องแบกรับในการทำงาน</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">02</span>
+                <div><h3>ช่วยเหลือเกษตรกรและแรงงานที่รายได้ได้รับผลกระทบ</h3><p>สนับสนุนกลุ่มอาชีพที่เผชิญรายได้ไม่แน่นอนและความเสี่ยงจากต้นทุนหรือสภาพอากาศ เพื่อให้มีความต่อเนื่องในการประกอบอาชีพ</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">03</span>
+                <div><h3>เพิ่มสภาพคล่องให้ SMEs และร้านค้ารายย่อย</h3><p>ช่วยให้ธุรกิจขนาดเล็กเข้าถึงเงินทุนหมุนเวียนและประคองกิจการในช่วงที่ต้นทุนสูงและกำลังซื้อเปราะบาง</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">04</span>
+                <div><h3>แก้ปัญหาหนี้ครัวเรือน</h3><p>เร่งหาแนวทางช่วยครัวเรือนจัดการภาระหนี้และลดความเสี่ยงจากการกู้ยืมนอกระบบ</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">05</span>
+                <div><h3>ส่งเสริมการท่องเที่ยวชุมชน</h3><p>สนับสนุนเส้นทางและกิจกรรมท่องเที่ยวที่เชื่อมโยงผู้ประกอบการท้องถิ่น สร้างรายได้หมุนเวียนในพื้นที่ และเหมาะกับกำลังซื้อของนักเดินทาง</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">06</span>
+                <div><h3>ยกระดับความปลอดภัยและป้องกันมิจฉาชีพ</h3><p>ดูแลจุดเสี่ยงในชุมชนควบคู่กับการป้องกันการหลอกลวง เพื่อสร้างความมั่นใจในการใช้ชีวิตและทำธุรกรรม</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">07</span>
+                <div><h3>พัฒนาสวัสดิการและส่งเสริมการออม</h3><p>เพิ่มหลักประกันให้ประชาชนเข้าถึงความช่วยเหลือที่จำเป็น พร้อมสนับสนุนการสร้างเงินออมและความมั่นคงทางการเงิน</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">08</span>
+                <div><h3>เตรียมพร้อมรับมืออุทกภัย</h3><p>วางแผนป้องกันและแจ้งเตือนล่วงหน้า พร้อมจัดระบบช่วยเหลือและฟื้นฟูผู้ได้รับผลกระทบให้ทันท่วงที</p></div>
+              </article>
+              <article class="recommendation">
+                <span class="recommendation-num">09</span>
+                <div><h3>สื่อสารโครงการโซลาร์ภาคประชาชนให้ชัดเจน</h3><p>ทำข้อมูลเกี่ยวกับเงื่อนไข ขั้นตอน และการเข้าร่วมโครงการให้เข้าใจง่าย เพื่อให้ประชาชนพิจารณาและเข้าถึงได้อย่างเหมาะสม</p></div>
+              </article>
+            </div>
+          </section>
+        </article>
+
+        <aside class="sidebar" aria-label="ข้อมูลประกอบรายงาน">
+          <section class="side-card">
+            <h2>ภาพรวมการสำรวจ</h2>
+            <div class="side-stat"><span>พื้นที่สำรวจ</span><strong>14 จังหวัด</strong></div>
+            <div class="side-stat"><span>กลุ่มตัวอย่าง</span><strong>420 คน</strong></div>
+            <div class="side-stat"><span>ช่วงข้อมูล</span><strong>ส.ค.–ต.ค. 2569</strong></div>
+            <div class="mini-bars" aria-label="คะแนนความเชื่อมั่นโดยรวมย้อนหลัง">
+              <div class="mini-bar-row"><span>ส.ค.</span><span class="mini-bar"><i style="width: 81.4%"></i></span><strong>40.70</strong></div>
+              <div class="mini-bar-row"><span>ก.ย.</span><span class="mini-bar"><i style="width: 80.6%"></i></span><strong>40.30</strong></div>
+              <div class="mini-bar-row"><span>ต.ค.</span><span class="mini-bar"><i style="width: 80.4%"></i></span><strong>40.20</strong></div>
+            </div>
+          </section>
+          <section class="side-card">
+            <h2>คะแนนที่น่าจับตา</h2>
+            <div class="side-stat"><span>สูงสุด · รายจ่ายจำเป็น</span><strong>52.90</strong></div>
+            <div class="side-stat"><span>เพิ่มขึ้นมากสุด · ยาเสพติด</span><strong class="change-up">+0.20</strong></div>
+            <div class="side-stat"><span>ลดลงมากสุด · ท่องเที่ยว</span><strong class="change-down">−0.40</strong></div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="report-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Southern Focusnews · รายงานข้อมูลภาคใต้</span>
+      <a href="#main-content">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+</div>
